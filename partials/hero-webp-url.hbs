@@ -1,0 +1,14 @@
+{{!-- Only wrap Ghost-generated WebP variants for the configured public image directory. --}}
+{{~#match @custom.hero_storage_prefix "~^" "https://storage.ghost.io/c/"~}}
+    {{~#match candidate "~^" (concat @custom.hero_storage_prefix "size/w" width "/format/webp/")~}}
+        {{~#match candidate "~" "?"~}}{{candidate}}
+        {{~else match candidate "~" "#"~}}{{candidate}}
+        {{~else match candidate "~" "%25"~}}{{candidate}}
+        {{~else match candidate "~" "/."~}}{{candidate}}
+        {{~else match candidate "~$" ".jpg"~}}{{> hero-delivery-url}}
+        {{~else match candidate "~$" ".jpeg"~}}{{> hero-delivery-url}}
+        {{~else match candidate "~$" ".webp"~}}{{> hero-delivery-url}}
+        {{~else match candidate "~$" ".png"~}}{{> hero-delivery-url}}
+        {{~else~}}{{candidate}}{{~/match~}}
+    {{~else~}}{{candidate}}{{~/match~}}
+{{~else~}}{{candidate}}{{~/match~}}

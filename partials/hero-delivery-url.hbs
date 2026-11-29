@@ -1,0 +1,5 @@
+{{~#match @custom.hero_delivery "Homepage only"~}}
+    {{~#is "home"~}}/_hero/v1/{{encode candidate}}{{~else~}}{{candidate}}{{~/is~}}
+{{~else match @custom.hero_delivery "Homepage and posts"~}}
+    {{~#is "home, post"~}}/_hero/v1/{{encode candidate}}{{~else~}}{{candidate}}{{~/is~}}
+{{~else~}}{{candidate}}{{~/match~}}
