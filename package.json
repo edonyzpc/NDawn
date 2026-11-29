@@ -60,6 +60,16 @@
             "white_logo_for_dark_mode": {
                 "type": "image"
             },
+            "hero_delivery": {
+                "type": "select",
+                "options": ["Off", "Homepage only", "Homepage and posts"],
+                "default": "Off"
+            },
+            "hero_storage_prefix": {
+                "type": "text",
+                "description": "Public Ghost Storage URL ending in /content/images/. Leave blank for direct delivery.",
+                "default": ""
+            },
             "show_featured_posts": {
                 "type": "boolean",
                 "default": true,
