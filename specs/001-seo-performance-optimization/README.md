@@ -1,6 +1,6 @@
 # 001 — NDawn SEO 与性能优化 SDD
 
-> 状态：实施中；F0、P0、P1、R0 已关闭，R1 发布前检查中
+> 2026-11-30 已复核线上 v2.4.0。验收结果、已知差异及暂缓项见[本轮收尾记录](evidence/seo-closeout.md)。下文保留原实施阶段记录。
 > 创建时间：2026-07-11
 > 上游方案：[SEO 与性能优化计划](../../docs/seo-performance-optimization-plan.md)
 
