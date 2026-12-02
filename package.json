@@ -111,6 +111,7 @@
         "test:zip": "node scripts/ci/validate-theme-package.mjs",
         "test:zip:ci": "node scripts/ci/validate-theme-package.mjs",
         "lint": "gulp lint",
+        "smoke:public": "node scripts/smoke/check-public-site.mjs",
         "zip": "gulp zip"
     },
     "devDependencies": {
